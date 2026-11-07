@@ -1,5 +1,5 @@
 ### Hi there 👋
-Please contact me at [`zha.inbox@gmail.com`](mailto:zha.inbox@gmail.com).
+Please contact me at [`szhang.mail@gmail.com`](mailto:szhang.mail@gmail.com).
 
 <!--
 **zha/zha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
