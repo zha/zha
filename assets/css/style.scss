@@ -1,0 +1,14 @@
+---
+---
+
+@import "jekyll-theme-minimal";
+
+/* Hide "View the Project on GitHub" */
+header .view {
+  display: none;
+}
+
+/* Hide "This project is maintained by ..." */
+footer p:first-child {
+  display: none;
+}
