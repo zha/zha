@@ -1,14 +1,35 @@
 ---
 ---
 
-@import "jekyll-theme-minimal";
+@import "{{ site.theme }}";
 
-/* Hide "View the Project on GitHub" */
-header .view {
+/* Hide the whole left sidebar: title, logo, description,
+   "View the Project on GitHub" link, download buttons */
+header {
+  display: none !important;
+}
+
+/* Hide "This project is maintained by ..." 
+footer p:not(:last-child) {
   display: none;
 }
 
-/* Hide "This project is maintained by ..." */
-footer p:first-child {
-  display: none;
+/* Let the README content use a single centered column */
+.wrapper {
+  width: auto;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  float: none;
+  width: auto;
+  padding-bottom: 0;
+}
+
+footer {
+  position: static;
+  float: none;
+  width: auto;
 }
